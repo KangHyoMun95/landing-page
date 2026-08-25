@@ -305,70 +305,17 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px)
 /* Hình minh hoạ hero */
 .hero__visual {
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   min-height: 380px;
-  color: var(--c-accent);
 }
-.device {
-  position: absolute;
-  background: var(--c-surface);
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+.hero__panel {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
   animation: float 7s ease-in-out infinite;
 }
-.device--browser {
-  top: 18%;
-  left: 4%;
-  width: 62%;
-  min-width: 220px;
-  padding: var(--sp-3);
-}
-.device--phone {
-  top: 4%;
-  right: 10%;
-  width: 118px;
-  height: 220px;
-  padding: var(--sp-3);
-  border-radius: 20px;
-  animation-delay: -2.2s;
-}
-.device--pad {
-  bottom: 6%;
-  right: 4%;
-  padding: var(--sp-4) var(--sp-5);
-  animation-delay: -4.4s;
-}
-.device__bar { display: flex; gap: 6px; margin-bottom: var(--sp-3); }
-.device__bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--c-border); }
-.device__bar i:first-child { background: var(--c-accent-3); }
-.device__bar i:nth-child(2) { background: #ffc75c; }
-.device__bar i:nth-child(3) { background: var(--c-accent); }
-.device__line {
-  display: block;
-  height: 8px;
-  border-radius: 4px;
-  background: var(--c-surface-2);
-  margin-bottom: var(--sp-2);
-}
-.device__line--short { width: 55%; }
-.device__block {
-  display: block;
-  height: 74px;
-  border-radius: var(--radius-sm);
-  background: linear-gradient(135deg, rgba(92, 242, 192, 0.25), rgba(123, 108, 255, 0.25));
-}
-.device__screen {
-  height: 100%;
-  border-radius: 12px;
-  background: linear-gradient(160deg, rgba(123, 108, 255, 0.28), rgba(255, 92, 138, 0.18));
-  display: flex;
-  align-items: flex-end;
-  gap: 6px;
-  padding: var(--sp-3);
-}
-.device__dot { width: 12px; height: 12px; border-radius: 3px; background: var(--c-accent); opacity: 0.85; }
-.device__dot:nth-child(2) { height: 22px; opacity: 0.6; }
-.device__dot:nth-child(3) { height: 34px; opacity: 0.4; }
 
 @keyframes float {
   0%, 100% { transform: translateY(0); }

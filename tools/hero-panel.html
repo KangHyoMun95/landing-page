@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Nguồn dựng assets/hero-panel.png</title>
+<!--
+  Trang này chỉ dùng để render ra assets/hero-panel.png, không phải một phần của website.
+  Cách tạo lại ảnh: xem README.md, mục "Tạo lại ảnh panel".
+-->
+<style>
+  :root{
+    --bg:#0a0c14; --surface:#141829; --surface-2:#1b2038; --border:#262c47;
+    --text:#e8ebf7; --muted:#9aa3c4;
+    --accent:#5cf2c0; --accent-2:#7b6cff; --accent-3:#ff5c8a; --ink:#04120d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:transparent}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+
+  .stage{position:relative;width:600px;height:450px;overflow:hidden}
+
+  /* Quầng sáng nền: đã chuyển sang CSS của trang (.hero__visual::before) để PNG nhẹ hơn
+  .glow{position:absolute;border-radius:50%;filter:blur(46px);pointer-events:none}
+  .glow--a{width:340px;height:300px;left:20px;top:40px;background:rgba(123,108,255,.34)}
+  .glow--b{width:300px;height:280px;right:10px;top:130px;background:rgba(92,242,192,.22)}
+  .glow--c{width:200px;height:180px;right:60px;bottom:-10px;background:rgba(255,92,138,.20)}
+
+  .card{position:absolute;background:var(--surface);border:1px solid var(--border);
+        box-shadow:0 26px 60px rgba(0,0,0,.55)}
+
+  /* ---- Cửa sổ trình duyệt ---- */
+  .browser{left:4px;top:74px;width:392px;height:296px;border-radius:16px;overflow:hidden}
+  .browser__bar{display:flex;align-items:center;gap:7px;height:36px;padding:0 13px;
+                background:var(--surface-2);border-bottom:1px solid var(--border)}
+  .dot{width:9px;height:9px;border-radius:50%}
+  .dot--r{background:#ff5c8a}.dot--y{background:#ffc75c}.dot--g{background:#5cf2c0}
+  .browser__url{margin-left:9px;flex:1;height:17px;border-radius:9px;background:var(--bg);
+                border:1px solid var(--border);display:flex;align-items:center;padding:0 9px;
+                font-size:8.5px;letter-spacing:.04em;color:var(--muted)}
+
+  /* Bàn cờ rắn săn mồi bên trong trình duyệt */
+  .board{position:relative;margin:13px;height:222px;border-radius:11px;background:#070911;
+         border:1px solid var(--border);overflow:hidden}
+  .board__grid{position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:22px 22px}
+  .seg{position:absolute;width:18px;height:18px;border-radius:6px}
+  .seg--head{box-shadow:0 0 16px rgba(92,242,192,.75)}
+  .eye{position:absolute;width:3.4px;height:3.4px;border-radius:50%;background:var(--ink)}
+  .food{position:absolute;width:13px;height:13px;border-radius:50%;background:var(--accent-3);
+        box-shadow:0 0 18px rgba(255,92,138,.9)}
+  .food::after{content:"";position:absolute;left:2.6px;top:2.2px;width:4px;height:4px;
+               border-radius:50%;background:rgba(255,255,255,.6)}
+
+  /* ---- Điện thoại ---- */
+  .phone{right:36px;top:6px;width:152px;height:300px;border-radius:26px;padding:9px}
+  .phone__screen{height:100%;border-radius:19px;padding:13px 11px;display:flex;flex-direction:column;
+    background:linear-gradient(165deg,rgba(123,108,255,.42),rgba(255,92,138,.26) 60%,rgba(10,12,20,.9))}
+  .hud{display:flex;gap:6px}
+  .hud__chip{flex:1;height:28px;border-radius:8px;background:rgba(10,12,20,.55);
+             border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;
+             gap:5px;font-size:9px;font-weight:700;line-height:1.6;color:var(--text);letter-spacing:.03em}
+  .hud__chip b{color:var(--accent)}
+  .phone__play{margin:auto;width:52px;height:52px;border-radius:50%;background:var(--accent);
+    box-shadow:0 0 26px rgba(92,242,192,.6);display:flex;align-items:center;justify-content:center}
+  .phone__rows{display:flex;flex-direction:column;gap:6px}
+  .row{height:8px;border-radius:4px;background:rgba(255,255,255,.16)}
+  .row--s{width:58%}
+  .phone__pad{display:flex;gap:6px;margin-top:11px}
+  .pad{flex:1;height:22px;border-radius:7px;background:rgba(10,12,20,.5);
+       border:1px solid rgba(255,255,255,.09)}
+  .pad--on{background:var(--accent);border-color:var(--accent)}
+
+  /* ---- Tay cầm ---- */
+  .gamepad{right:0;bottom:8px;width:156px;height:96px;border-radius:20px;
+           display:flex;align-items:center;justify-content:center;color:var(--accent)}
+  .gamepad svg{filter:drop-shadow(0 0 12px rgba(92,242,192,.45))}
+
+  /* ---- Nhãn nổi ---- */
+  .pill{position:absolute;left:24px;bottom:34px;display:flex;align-items:center;gap:6px;
+        padding:6px 13px;border-radius:999px;background:var(--accent);color:var(--ink);
+        font-size:10.5px;font-weight:800;letter-spacing:.06em;
+        box-shadow:0 12px 26px rgba(92,242,192,.32)}
+</style>
+</head>
+<body>
+<div class="stage">
+
+  <!-- Trình duyệt + bàn cờ rắn săn mồi -->
+  <div class="card browser">
+    <div class="browser__bar">
+      <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+      <span class="browser__url">toolbox.studio</span>
+    </div>
+    <div class="board">
+      <div class="board__grid"></div>
+      <!-- thân rắn: từ đuôi (tím) tới đầu (xanh) -->
+      <div class="seg" style="left:46px;top:134px;background:#7b6cff"></div>
+      <div class="seg" style="left:68px;top:134px;background:#8a72f2"></div>
+      <div class="seg" style="left:90px;top:134px;background:#9b7ce4"></div>
+      <div class="seg" style="left:112px;top:134px;background:#7fa8d6"></div>
+      <div class="seg" style="left:112px;top:112px;background:#6fc6cd"></div>
+      <div class="seg" style="left:112px;top:90px;background:#63dbc4"></div>
+      <div class="seg" style="left:134px;top:90px;background:#5ce9bf"></div>
+      <div class="seg seg--head" style="left:156px;top:90px;background:#5cf2c0">
+        <span class="eye" style="left:10.6px;top:4.8px"></span>
+        <span class="eye" style="left:10.6px;top:9.8px"></span>
+      </div>
+      <div class="food" style="left:243px;top:48px"></div>
+    </div>
+  </div>
+
+  <!-- Điện thoại -->
+  <div class="card phone">
+    <div class="phone__screen">
+      <div class="hud">
+        <span class="hud__chip">ĐIỂM <b>128</b></span>
+        <span class="hud__chip">LV <b>6</b></span>
+      </div>
+      <div class="phone__play">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5l11 7-11 7z" fill="#04120d"></path></svg>
+      </div>
+      <div class="phone__rows">
+        <span class="row"></span><span class="row row--s"></span>
+      </div>
+      <div class="phone__pad">
+        <span class="pad"></span><span class="pad pad--on"></span><span class="pad"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tay cầm -->
+  <div class="card gamepad">
+    <svg viewBox="0 0 64 40" width="96" height="60" fill="none" stroke="currentColor" stroke-width="2.2">
+      <rect x="1.5" y="8.5" width="61" height="29" rx="12.5"></rect>
+      <rect x="12" y="19" width="12" height="3" rx="1.5" fill="currentColor" stroke="none"></rect>
+      <rect x="16.5" y="14.5" width="3" height="12" rx="1.5" fill="currentColor" stroke="none"></rect>
+      <circle cx="44" cy="18" r="3.2" fill="currentColor" stroke="none"></circle>
+      <circle cx="51" cy="25" r="3.2" fill="currentColor" stroke="none"></circle>
+    </svg>
+  </div>
+
+  <!-- Nhãn -->
+  <div class="pill">
+    <svg viewBox="0 0 24 24" width="11" height="11"><path d="M8 5l11 7-11 7z" fill="#04120d"></path></svg>
+    HTML5 · 60 FPS
+  </div>
+</div>
+</body>
+</html>
