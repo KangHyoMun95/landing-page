@@ -1,0 +1,223 @@
+/* =========================================================
+   ToolBox Studio — game.css
+   Style riêng cho khu vực mini game rắn săn mồi
+   ========================================================= */
+
+.section--game {
+  position: relative;
+  background:
+    radial-gradient(900px 420px at 50% 0%, rgba(123, 108, 255, 0.13), transparent 70%),
+    var(--c-bg);
+}
+
+.game {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: var(--sp-6);
+  align-items: start;
+}
+
+/* ---------- Khung game ---------- */
+.game__stage {
+  padding: var(--sp-5);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- Bảng điểm ---------- */
+.game__scoreboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-4);
+}
+.score {
+  padding: var(--sp-3);
+  text-align: center;
+  border-radius: var(--radius-sm);
+  background: var(--c-bg);
+  border: 1px solid var(--c-border);
+}
+.score__label {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-text-muted);
+}
+.score__value {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--c-text);
+  font-variant-numeric: tabular-nums;
+}
+.score--best .score__value { color: var(--c-accent); }
+
+/* Nhấp nháy nhẹ khi điểm tăng */
+.score__value.is-bump { animation: bump 0.32s var(--ease); }
+@keyframes bump {
+  0%   { transform: scale(1); }
+  45%  { transform: scale(1.22); color: var(--c-accent); }
+  100% { transform: scale(1); }
+}
+
+/* ---------- Canvas ---------- */
+.game__canvas-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #070911;
+  border: 1px solid var(--c-border);
+}
+
+.game__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;   /* để vuốt điều khiển, không cuộn trang */
+}
+.game__canvas:focus-visible { outline: 2px solid var(--c-accent); outline-offset: -2px; }
+
+/* ---------- Lớp phủ trạng thái ---------- */
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-5);
+  background: rgba(7, 9, 17, 0.86);
+  backdrop-filter: blur(3px);
+  transition: opacity 0.22s var(--ease), visibility 0.22s;
+}
+.overlay.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.overlay__panel { text-align: center; max-width: 340px; }
+.overlay__title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: var(--sp-3);
+}
+.overlay__title--over { color: var(--c-accent-3); }
+.overlay__text {
+  margin-bottom: var(--sp-5);
+  color: var(--c-text-muted);
+  font-size: 0.93rem;
+}
+.overlay__text strong { color: var(--c-accent); font-family: var(--font-mono); }
+.overlay__hint {
+  margin-top: var(--sp-4);
+  font-size: 0.78rem;
+  color: #6b7499;
+}
+
+/* ---------- D-pad điều khiển cảm ứng ---------- */
+.dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  grid-template-rows: repeat(3, 60px);
+  justify-content: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-5);
+}
+.dpad__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--c-border);
+  background: var(--c-bg);
+  color: var(--c-text-muted);
+  transition: background-color 0.15s var(--ease), color 0.15s var(--ease), transform 0.1s var(--ease);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.dpad__btn:active,
+.dpad__btn.is-pressed {
+  background: var(--c-accent);
+  color: var(--c-accent-ink);
+  transform: scale(0.94);
+}
+.dpad__btn--up    { grid-area: 1 / 2; }
+.dpad__btn--left  { grid-area: 2 / 1; }
+.dpad__btn--pause { grid-area: 2 / 2; border-radius: 50%; }
+.dpad__btn--right { grid-area: 2 / 3; }
+.dpad__btn--down  { grid-area: 3 / 2; }
+
+/* ---------- Cột hướng dẫn ---------- */
+.game__side {
+  padding: var(--sp-6);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+}
+.game__side-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: var(--sp-4);
+}
+
+.keylist { display: grid; gap: var(--sp-3); margin-bottom: var(--sp-5); }
+.keylist__item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: 0.9rem;
+  color: var(--c-text-muted);
+}
+.keys { display: inline-flex; gap: 4px; flex: none; }
+kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 6px;
+  border-radius: 6px;
+  border: 1px solid var(--c-border);
+  border-bottom-width: 2px;
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.game__note {
+  font-size: 0.88rem;
+  color: var(--c-text-muted);
+  margin-bottom: var(--sp-3);
+}
+.game__note--muted { font-size: 0.8rem; color: #6b7499; margin-bottom: 0; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .game { grid-template-columns: 1fr; }
+  .game__side { order: 2; }
+}
+
+@media (min-width: 901px) {
+  /* Trên máy tính ưu tiên bàn phím — d-pad chỉ hiện với thiết bị cảm ứng */
+  .dpad { display: none; }
+  body.is-touch .dpad { display: grid; }
+}
+
+@media (max-width: 480px) {
+  .game__stage { padding: var(--sp-4); }
+  .game__scoreboard { gap: var(--sp-2); }
+  .score { padding: var(--sp-2); }
+  .score__value { font-size: 1.15rem; }
+  .dpad { grid-template-columns: repeat(3, 54px); grid-template-rows: repeat(3, 54px); }
+}

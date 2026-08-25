@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ToolBox Studio — Thiết kế Website, Mobile App &amp; Game</title>
+<meta name="description" content="ToolBox Studio chuyên thiết kế và phát triển website, ứng dụng mobile và các sản phẩm liên quan tới trò chơi. Chơi thử mini game rắn săn mồi ngay trên trang.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+
+<a class="skip-link" href="#hero">Bỏ qua tới nội dung chính</a>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="logo" href="#hero" aria-label="ToolBox Studio — về đầu trang">
+      <svg class="logo__mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="11" height="11" rx="2" fill="var(--c-accent)"></rect>
+        <rect x="18" y="3" width="11" height="11" rx="2" fill="var(--c-accent-2)" opacity="0.75"></rect>
+        <rect x="3" y="18" width="11" height="11" rx="2" fill="var(--c-accent-2)" opacity="0.75"></rect>
+        <rect x="18" y="18" width="11" height="11" rx="2" fill="var(--c-accent-3)"></rect>
+      </svg>
+      <span class="logo__text">Tool<span class="logo__text-accent">Box</span></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="primaryNav">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+
+    <nav class="nav" id="primaryNav" aria-label="Điều hướng chính">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#services">Dịch vụ</a></li>
+        <li><a class="nav__link" href="#work">Dự án</a></li>
+        <li><a class="nav__link" href="#game">Mini game</a></li>
+        <li><a class="nav__link" href="#process">Quy trình</a></li>
+        <li><a class="nav__link nav__link--cta" href="#contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Web · Mobile App · Game</p>
+      <h1 class="hero__title">
+        Chúng tôi tạo ra sản phẩm số<br>
+        <span class="hero__title-accent">khiến người dùng muốn chơi tiếp.</span>
+      </h1>
+      <p class="hero__desc">
+        ToolBox Studio thiết kế và phát triển website, ứng dụng mobile và các sản phẩm
+        liên quan tới trò chơi — từ game casual cho tới hệ thống gamification cho doanh nghiệp.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#contact">Bắt đầu dự án</a>
+        <a class="btn btn--ghost" href="#game">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+            <path d="M8 5v14l11-7z" fill="currentColor"></path>
+          </svg>
+          Chơi thử mini game
+        </a>
+      </div>
+      <dl class="hero__stats">
+        <div class="stat">
+          <dt class="stat__label">Dự án bàn giao</dt>
+          <dd class="stat__value" data-count-to="120">120+</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">Năm kinh nghiệm</dt>
+          <dd class="stat__value" data-count-to="8">8</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">Khách hàng đồng hành</dt>
+          <dd class="stat__value" data-count-to="45">45+</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="device device--phone">
+        <div class="device__screen">
+          <span class="device__dot"></span><span class="device__dot"></span><span class="device__dot"></span>
+        </div>
+      </div>
+      <div class="device device--browser">
+        <div class="device__bar"><i></i><i></i><i></i></div>
+        <div class="device__body">
+          <span class="device__line"></span>
+          <span class="device__line device__line--short"></span>
+          <span class="device__block"></span>
+        </div>
+      </div>
+      <div class="device device--pad">
+        <svg viewBox="0 0 64 40" width="88" height="55" aria-hidden="true" focusable="false">
+          <rect x="1" y="8" width="62" height="30" rx="12" fill="none" stroke="currentColor" stroke-width="2"></rect>
+          <rect x="12" y="19" width="12" height="3" rx="1.5" fill="currentColor"></rect>
+          <rect x="16.5" y="14.5" width="3" height="12" rx="1.5" fill="currentColor"></rect>
+          <circle cx="44" cy="18" r="3" fill="currentColor"></circle>
+          <circle cx="51" cy="25" r="3" fill="currentColor"></circle>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__eyebrow">Dịch vụ</p>
+      <h2 class="section__title">Chúng tôi làm gì</h2>
+      <p class="section__desc">
+        Một đội ngũ, trọn vòng đời sản phẩm: từ ý tưởng, thiết kế, lập trình cho tới vận hành sau khi ra mắt.
+      </p>
+    </header>
+
+    <ul class="cards">
+      <li class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="4" width="19" height="15" rx="2"></rect><path d="M2.5 8.5h19M6 6.2h.01M8.5 6.2h.01"></path>
+          </svg>
+        </span>
+        <h3 class="card__title">Phát triển Website</h3>
+        <p class="card__desc">Landing page, web app, portal quản trị — tốc độ tải nhanh, chuẩn SEO, responsive trên mọi thiết bị.</p>
+      </li>
+      <li class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6.5" y="2.5" width="11" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path>
+          </svg>
+        </span>
+        <h3 class="card__title">Ứng dụng Mobile</h3>
+        <p class="card__desc">Ứng dụng iOS &amp; Android mượt mà, đưa lên App Store và Google Play cùng quy trình phát hành đầy đủ.</p>
+      </li>
+      <li class="card reveal card--highlight">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="6.5" width="20" height="11" rx="5.5"></rect>
+            <path d="M6 12h4M8 10v4"></path><circle cx="16.5" cy="10.8" r="1.1" fill="currentColor"></circle><circle cx="19" cy="13.4" r="1.1" fill="currentColor"></circle>
+          </svg>
+        </span>
+        <h3 class="card__title">Phát triển Game</h3>
+        <p class="card__desc">Game casual, hyper-casual, game HTML5 chạy thẳng trên trình duyệt — gameplay chắc tay, giữ chân người chơi.</p>
+      </li>
+      <li class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.5 3 7v10l9 4.5 9-4.5V7z"></path><path d="M3 7l9 4.5L21 7M12 11.5V21"></path>
+          </svg>
+        </span>
+        <h3 class="card__title">Thiết kế UI/UX</h3>
+        <p class="card__desc">Nghiên cứu người dùng, wireframe, design system và prototype có thể bấm thử trước khi viết dòng code đầu tiên.</p>
+      </li>
+      <li class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.8l2.7 5.7 6.3.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.4l6.3-.9z"></path>
+          </svg>
+        </span>
+        <h3 class="card__title">Gamification</h3>
+        <p class="card__desc">Thêm cơ chế điểm thưởng, nhiệm vụ, bảng xếp hạng vào sản phẩm sẵn có để tăng tương tác và tỉ lệ quay lại.</p>
+      </li>
+      <li class="card reveal">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.5 12a8.5 8.5 0 1 1-2.5-6"></path><path d="M20.5 3.5V9h-5.5"></path>
+          </svg>
+        </span>
+        <h3 class="card__title">Vận hành &amp; Nâng cấp</h3>
+        <p class="card__desc">Theo dõi hiệu năng, sửa lỗi, cập nhật tính năng theo từng sprint sau khi sản phẩm đã lên sóng.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ WORK / PORTFOLIO ============ -->
+<section class="section section--alt" id="work">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__eyebrow">Dự án</p>
+      <h2 class="section__title">Một vài sản phẩm gần đây</h2>
+      <p class="section__desc">Mỗi dự án là một bài toán riêng — dưới đây là những sản phẩm tiêu biểu chúng tôi đã bàn giao.</p>
+    </header>
+
+    <ul class="works">
+      <li class="work reveal">
+        <div class="work__thumb work__thumb--1" aria-hidden="true"><span class="work__thumb-tag">HTML5 Game</span></div>
+        <div class="work__body">
+          <h3 class="work__title">Neon Runner</h3>
+          <p class="work__desc">Game endless-runner chạy trên trình duyệt, 60 FPS, hơn 500.000 lượt chơi trong 3 tháng đầu.</p>
+          <ul class="tags"><li class="tag">Canvas</li><li class="tag">Game</li><li class="tag">Web</li></ul>
+        </div>
+      </li>
+      <li class="work reveal">
+        <div class="work__thumb work__thumb--2" aria-hidden="true"><span class="work__thumb-tag">Mobile App</span></div>
+        <div class="work__body">
+          <h3 class="work__title">Quest Habit</h3>
+          <p class="work__desc">Ứng dụng theo dõi thói quen dưới dạng nhập vai: nhiệm vụ hằng ngày, điểm kinh nghiệm, lên cấp nhân vật.</p>
+          <ul class="tags"><li class="tag">iOS</li><li class="tag">Android</li><li class="tag">Gamification</li></ul>
+        </div>
+      </li>
+      <li class="work reveal">
+        <div class="work__thumb work__thumb--3" aria-hidden="true"><span class="work__thumb-tag">Website</span></div>
+        <div class="work__body">
+          <h3 class="work__title">Arcade Hub</h3>
+          <p class="work__desc">Cổng thông tin và cộng đồng cho studio game indie, tích hợp bảng xếp hạng thời gian thực.</p>
+          <ul class="tags"><li class="tag">Web App</li><li class="tag">Realtime</li></ul>
+        </div>
+      </li>
+      <li class="work reveal">
+        <div class="work__thumb work__thumb--4" aria-hidden="true"><span class="work__thumb-tag">Esports</span></div>
+        <div class="work__body">
+          <h3 class="work__title">Clash Arena</h3>
+          <p class="work__desc">Hệ thống quản lý giải đấu esports: đăng ký đội, sinh nhánh đấu, cập nhật kết quả trực tiếp.</p>
+          <ul class="tags"><li class="tag">Dashboard</li><li class="tag">Web</li></ul>
+        </div>
+      </li>
+      <li class="work reveal">
+        <div class="work__thumb work__thumb--5" aria-hidden="true"><span class="work__thumb-tag">Mini Game</span></div>
+        <div class="work__body">
+          <h3 class="work__title">Lucky Spin Campaign</h3>
+          <p class="work__desc">Chuỗi mini game marketing cho nhãn hàng FMCG, tăng 3,2 lần thời gian ở lại trang.</p>
+          <ul class="tags"><li class="tag">Marketing</li><li class="tag">Game</li></ul>
+        </div>
+      </li>
+      <li class="work reveal">
+        <div class="work__thumb work__thumb--6" aria-hidden="true"><span class="work__thumb-tag">UI/UX</span></div>
+        <div class="work__body">
+          <h3 class="work__title">ToolBox Design System</h3>
+          <p class="work__desc">Bộ design system dùng chung cho 4 sản phẩm game của một khách hàng tại Singapore.</p>
+          <ul class="tags"><li class="tag">Design System</li><li class="tag">UI/UX</li></ul>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ MINI GAME ============ -->
+<section class="section section--game" id="game">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__eyebrow">Mini game</p>
+      <h2 class="section__title">Rắn săn mồi — chơi ngay tại đây</h2>
+      <p class="section__desc">
+        Không cài đặt, không tải về. Đây cũng chính là cách chúng tôi làm game HTML5:
+        chạy thẳng trong trình duyệt, mượt trên cả máy tính lẫn điện thoại.
+      </p>
+    </header>
+
+    <div class="game reveal">
+      <div class="game__stage">
+        <div class="game__scoreboard">
+          <div class="score">
+            <span class="score__label">Điểm</span>
+            <span class="score__value" id="scoreValue">0</span>
+          </div>
+          <div class="score score--best">
+            <span class="score__label">Kỷ lục</span>
+            <span class="score__value" id="bestValue">0</span>
+          </div>
+          <div class="score">
+            <span class="score__label">Cấp độ</span>
+            <span class="score__value" id="levelValue">1</span>
+          </div>
+        </div>
+
+        <div class="game__canvas-wrap">
+          <canvas id="snakeCanvas" class="game__canvas" tabindex="0"
+                  role="img"
+                  aria-label="Khu vực trò chơi rắn săn mồi. Dùng phím mũi tên hoặc WASD để điều khiển."></canvas>
+
+          <!-- Lớp phủ trạng thái: idle / paused / gameover -->
+          <div class="overlay" id="gameOverlay">
+            <div class="overlay__panel">
+              <h3 class="overlay__title" id="overlayTitle">Rắn săn mồi</h3>
+              <p class="overlay__text" id="overlayText">
+                Dùng phím mũi tên hoặc W A S D để di chuyển. Trên điện thoại, vuốt trên khung game.
+              </p>
+              <button class="btn btn--primary" id="primaryActionBtn" type="button">Bắt đầu chơi</button>
+              <p class="overlay__hint" id="overlayHint">Nhấn Space để tạm dừng khi đang chơi.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Điều khiển cảm ứng -->
+        <div class="dpad" id="dpad" aria-label="Nút điều khiển">
+          <button class="dpad__btn dpad__btn--up" type="button" data-dir="up" aria-label="Đi lên">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 6l7 9H5z" fill="currentColor"></path></svg>
+          </button>
+          <button class="dpad__btn dpad__btn--left" type="button" data-dir="left" aria-label="Sang trái">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 12l9-7v14z" fill="currentColor"></path></svg>
+          </button>
+          <button class="dpad__btn dpad__btn--pause" type="button" id="pauseBtn" aria-label="Tạm dừng hoặc tiếp tục">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"></path></svg>
+          </button>
+          <button class="dpad__btn dpad__btn--right" type="button" data-dir="right" aria-label="Sang phải">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M18 12L9 19V5z" fill="currentColor"></path></svg>
+          </button>
+          <button class="dpad__btn dpad__btn--down" type="button" data-dir="down" aria-label="Đi xuống">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 18l-7-9h14z" fill="currentColor"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <aside class="game__side">
+        <h3 class="game__side-title">Cách chơi</h3>
+        <ul class="keylist">
+          <li class="keylist__item"><span class="keys"><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd></span> Di chuyển</li>
+          <li class="keylist__item"><span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span> Di chuyển</li>
+          <li class="keylist__item"><span class="keys"><kbd>Space</kbd></span> Tạm dừng / tiếp tục</li>
+          <li class="keylist__item"><span class="keys"><kbd>R</kbd></span> Chơi lại</li>
+          <li class="keylist__item"><span class="keys"><kbd>Vuốt</kbd></span> Điều khiển trên điện thoại</li>
+        </ul>
+        <p class="game__note">
+          Ăn mồi để dài thêm và cộng điểm. Tốc độ tăng dần theo mỗi 5 điểm.
+          Đâm vào tường hoặc vào chính thân mình là thua.
+        </p>
+        <p class="game__note game__note--muted">
+          Kỷ lục được lưu ngay trên trình duyệt của bạn, không gửi đi đâu cả.
+        </p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section" id="process">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__eyebrow">Quy trình</p>
+      <h2 class="section__title">Từ ý tưởng tới lúc lên sóng</h2>
+      <p class="section__desc">Năm bước rõ ràng, bạn luôn biết dự án đang ở đâu và bước tiếp theo là gì.</p>
+    </header>
+
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step__num">01</span>
+        <h3 class="step__title">Tiếp nhận &amp; tư vấn</h3>
+        <p class="step__desc">Nghe bài toán của bạn, làm rõ mục tiêu, người dùng và phạm vi sản phẩm.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__num">02</span>
+        <h3 class="step__title">Thiết kế</h3>
+        <p class="step__desc">Wireframe, giao diện và prototype bấm thử được để chốt trải nghiệm trước khi code.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__num">03</span>
+        <h3 class="step__title">Lập trình</h3>
+        <p class="step__desc">Chia sprint 1–2 tuần, bạn xem được bản chạy thật sau mỗi vòng lặp.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__num">04</span>
+        <h3 class="step__title">Kiểm thử</h3>
+        <p class="step__desc">Test đa thiết bị, tối ưu hiệu năng, cân bằng gameplay trước khi phát hành.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__num">05</span>
+        <h3 class="step__title">Bàn giao &amp; đồng hành</h3>
+        <p class="step__desc">Đưa sản phẩm lên sóng, chuyển giao tài liệu và tiếp tục hỗ trợ nâng cấp.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--alt" id="contact">
+  <div class="container contact">
+    <div class="contact__intro reveal">
+      <p class="section__eyebrow">Liên hệ</p>
+      <h2 class="section__title">Kể cho chúng tôi nghe về dự án của bạn</h2>
+      <p class="section__desc">
+        Gửi vài dòng mô tả, chúng tôi phản hồi trong vòng 24 giờ làm việc kèm ước lượng thời gian và chi phí.
+      </p>
+      <ul class="contact__list">
+        <li class="contact__item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"></rect><path d="M3 6l9 6.5L21 6"></path></svg>
+          <a href="mailto:hello@toolbox.studio">hello@toolbox.studio</a>
+        </li>
+        <li class="contact__item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3h3l2 5-2.5 1.5a12 12 0 0 0 5.5 5.5L16 12.5l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 7.2 2 2 0 0 1 6 5z"></path></svg>
+          <a href="tel:+842838000000">+84 28 3800 0000</a>
+        </li>
+        <li class="contact__item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+          <span>Quận 1, TP. Hồ Chí Minh</span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="form reveal" id="contactForm" novalidate>
+      <div class="field">
+        <label class="field__label" for="name">Họ và tên</label>
+        <input class="field__input" type="text" id="name" name="name" autocomplete="name" placeholder="Nguyễn Văn A" required>
+        <p class="field__error" id="name-error" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="email">Email</label>
+        <input class="field__input" type="email" id="email" name="email" autocomplete="email" placeholder="ban@congty.com" required>
+        <p class="field__error" id="email-error" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="type">Loại dự án</label>
+        <select class="field__input field__input--select" id="type" name="type" required>
+          <option value="">— Chọn loại dự án —</option>
+          <option value="website">Website</option>
+          <option value="mobile">Ứng dụng mobile</option>
+          <option value="game">Game</option>
+          <option value="gamification">Gamification</option>
+          <option value="other">Khác</option>
+        </select>
+        <p class="field__error" id="type-error" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="message">Mô tả ngắn</label>
+        <textarea class="field__input field__input--area" id="message" name="message" rows="4" placeholder="Mục tiêu, người dùng, thời gian mong muốn..." required></textarea>
+        <p class="field__error" id="message-error" role="alert"></p>
+      </div>
+
+      <button class="btn btn--primary btn--block" type="submit">Gửi yêu cầu</button>
+      <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="logo__text">Tool<span class="logo__text-accent">Box</span></span>
+      <p class="footer__tagline">Website · Mobile App · Game — làm bằng tay, chăm bằng tâm.</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Liên kết chân trang">
+      <a class="footer__link" href="#services">Dịch vụ</a>
+      <a class="footer__link" href="#work">Dự án</a>
+      <a class="footer__link" href="#game">Mini game</a>
+      <a class="footer__link" href="#contact">Liên hệ</a>
+    </nav>
+
+    <ul class="socials">
+      <li><a class="social" href="#" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5H16.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3H10v8z"></path></svg>
+      </a></li>
+      <li><a class="social" href="#" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"></path></svg>
+      </a></li>
+      <li><a class="social" href="#" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"></path></svg>
+      </a></li>
+    </ul>
+  </div>
+  <div class="container footer__bottom">
+    <p>© <span id="year">2026</span> ToolBox Studio. Mọi quyền được bảo lưu.</p>
+  </div>
+</footer>
+
+<script src="js/snake.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

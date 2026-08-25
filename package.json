@@ -1,0 +1,9 @@
+{
+  "name": "toolbox-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page thuần HTML/CSS/JS cho studio làm website, mobile app và game — kèm mini game rắn săn mồi.",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  }
+}

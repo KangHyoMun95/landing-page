@@ -1,0 +1,12 @@
+# Chỉ giữ lại file cần cho trang chạy
+.git
+.gitignore
+Dockerfile
+.dockerignore
+CLAUDE.md
+README.md
+package.json
+package-lock.json
+node_modules
+*.log
+_*.html
