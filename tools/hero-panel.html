@@ -19,11 +19,8 @@
 
   .stage{position:relative;width:600px;height:450px;overflow:hidden}
 
-  /* Quầng sáng nền: đã chuyển sang CSS của trang (.hero__visual::before) để PNG nhẹ hơn
-  .glow{position:absolute;border-radius:50%;filter:blur(46px);pointer-events:none}
-  .glow--a{width:340px;height:300px;left:20px;top:40px;background:rgba(123,108,255,.34)}
-  .glow--b{width:300px;height:280px;right:10px;top:130px;background:rgba(92,242,192,.22)}
-  .glow--c{width:200px;height:180px;right:60px;bottom:-10px;background:rgba(255,92,138,.20)}
+  /* Quầng sáng nền đã chuyển sang CSS của trang (.hero__visual::before):
+     để ngoài PNG thì file nhẹ hơn nhiều và ánh sáng co giãn theo layout. */
 
   .card{position:absolute;background:var(--surface);border:1px solid var(--border);
         box-shadow:0 26px 60px rgba(0,0,0,.55)}

@@ -310,7 +310,21 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px)
   justify-content: center;
   min-height: 380px;
 }
+/* Quầng sáng sau panel — để ở CSS thay vì nướng vào PNG: file ảnh nhẹ hơn 3,5 lần
+   và ánh sáng co giãn theo layout */
+.hero__visual::before {
+  content: "";
+  position: absolute;
+  inset: 6% -2% 4%;
+  background:
+    radial-gradient(closest-side at 28% 36%, rgba(123, 108, 255, 0.40), transparent 74%),
+    radial-gradient(closest-side at 80% 52%, rgba(92, 242, 192, 0.24), transparent 72%),
+    radial-gradient(closest-side at 74% 92%, rgba(255, 92, 138, 0.22), transparent 70%);
+  filter: blur(16px);
+  pointer-events: none;
+}
 .hero__panel {
+  position: relative;
   width: 100%;
   max-width: 560px;
   height: auto;
