@@ -29,6 +29,7 @@ Trang có một khu vực **mini game rắn săn mồi (Snake)** chơi trực ti
 │   ├── main.js         # Nav, scroll, hiệu ứng, form
 │   └── snake.js        # Toàn bộ logic mini game rắn săn mồi
 ├── assets/             # Ảnh, SVG, favicon (tự chứa, không link ngoài)
+├── tools/              # Nguồn HTML để render ảnh, không nằm trong bản deploy
 ├── Dockerfile          # Đóng gói bằng nginx, phục vụ ở cổng 80
 └── nginx.conf          # Cấu hình nginx cho trang tĩnh
 ```

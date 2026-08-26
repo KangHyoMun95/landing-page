@@ -99,7 +99,10 @@ Toàn bộ logic nằm trong [`js/snake.js`](js/snake.js), đóng gói trong IIF
 │   ├── main.js         # Nav, scroll, hiệu ứng, form liên hệ
 │   └── snake.js        # Toàn bộ logic mini game rắn săn mồi
 ├── assets/
-│   └── favicon.svg
+│   ├── favicon.svg
+│   └── hero-panel.png  # Ảnh minh hoạ ở hero (render từ tools/)
+├── tools/
+│   └── hero-panel.html # Nguồn dựng hero-panel.png, không nằm trong bản deploy
 ├── Dockerfile          # Đóng gói bằng nginx, phục vụ ở cổng 80
 ├── nginx.conf          # Cấu hình nginx cho trang tĩnh
 └── CLAUDE.md           # Yêu cầu và quy ước của dự án
@@ -146,6 +149,27 @@ const MIN_STEP_MS = 70;        // tốc độ nhanh nhất
 const SPEED_UP_PER_LEVEL = 9;  // mỗi cấp nhanh thêm bao nhiêu ms
 const POINTS_PER_LEVEL = 5;    // bao nhiêu điểm thì lên cấp
 ```
+
+### Tạo lại ảnh panel ở hero
+
+Ảnh `assets/hero-panel.png` không vẽ bằng phần mềm đồ hoạ mà **render từ HTML/CSS** — nguồn nằm ở [`tools/hero-panel.html`](tools/hero-panel.html). Sửa file đó rồi chạy lại hai lệnh sau (cần Google Chrome và ImageMagick):
+
+```bash
+google-chrome --headless=new --hide-scrollbars \
+  --window-size=600,537 --force-device-scale-factor=2 \
+  --default-background-color=00000000 --virtual-time-budget=2000 \
+  --screenshot=/tmp/raw.png "file://$PWD/tools/hero-panel.html"
+
+convert /tmp/raw.png -crop 1200x900+0+0 +repage \
+  -strip -define png:compression-level=9 assets/hero-panel.png
+```
+
+Vài điểm cần biết:
+
+- **Vì sao `--window-size=600,537` mà ảnh lại là 600×450?** Headless Chrome để lại khoảng 87px chiều cao cho khung cửa sổ, nên viewport thật chỉ cao `537 − 87 = 450`. Bước `-crop` cắt bỏ dải thừa ở đáy.
+- `--force-device-scale-factor=2` cho ảnh 2x (1200×900) để nét trên màn hình retina.
+- `--default-background-color=00000000` giữ nền trong suốt.
+- Quầng sáng phía sau panel **cố ý không nướng vào PNG** mà đặt ở CSS (`.hero__visual::before`): gradient mờ làm PNG phình từ 207KB lên 355KB, đặt ở CSS vừa nhẹ hơn vừa co giãn theo layout.
 
 ### Kết nối form liên hệ với backend
 
